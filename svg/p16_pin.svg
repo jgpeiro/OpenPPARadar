@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 236" width="700" height="236" font-family="Inter, Arial, sans-serif" role="img"><title>Column fed by the real pin</title><defs></defs><path d="M52.00 184.00 L342.00 184.00" fill="none" stroke="#e3e3e3" stroke-width="0.8" stroke-linejoin="miter"/>
+<text x="46.00" y="188.00" font-size="10.5" fill="#5f5f5f" text-anchor="end" font-weight="400">−40</text>
+<path d="M52.00 146.50 L342.00 146.50" fill="none" stroke="#e3e3e3" stroke-width="0.8" stroke-linejoin="miter"/>
+<text x="46.00" y="150.50" font-size="10.5" fill="#5f5f5f" text-anchor="end" font-weight="400">−30</text>
+<path d="M52.00 109.00 L342.00 109.00" fill="none" stroke="#e3e3e3" stroke-width="0.8" stroke-linejoin="miter"/>
+<text x="46.00" y="113.00" font-size="10.5" fill="#5f5f5f" text-anchor="end" font-weight="400">−20</text>
+<path d="M52.00 71.50 L342.00 71.50" fill="none" stroke="#e3e3e3" stroke-width="0.8" stroke-linejoin="miter"/>
+<text x="46.00" y="75.50" font-size="10.5" fill="#5f5f5f" text-anchor="end" font-weight="400">−10</text>
+<path d="M52.00 34.00 L342.00 34.00" fill="none" stroke="#e3e3e3" stroke-width="0.8" stroke-linejoin="miter"/>
+<text x="46.00" y="38.00" font-size="10.5" fill="#5f5f5f" text-anchor="end" font-weight="400">0</text>
+<path d="M52.00 184.00 L52.00 188.00" fill="none" stroke="#8a8a8a" stroke-width="0.8" stroke-linejoin="miter"/>
+<text x="52.00" y="200.00" font-size="10.5" fill="#5f5f5f" text-anchor="middle" font-weight="400">25</text>
+<path d="M124.50 184.00 L124.50 188.00" fill="none" stroke="#8a8a8a" stroke-width="0.8" stroke-linejoin="miter"/>
+<text x="124.50" y="200.00" font-size="10.5" fill="#5f5f5f" text-anchor="middle" font-weight="400">25.5</text>
+<path d="M197.00 184.00 L197.00 188.00" fill="none" stroke="#8a8a8a" stroke-width="0.8" stroke-linejoin="miter"/>
+<text x="197.00" y="200.00" font-size="10.5" fill="#5f5f5f" text-anchor="middle" font-weight="400">26</text>
+<path d="M269.50 184.00 L269.50 188.00" fill="none" stroke="#8a8a8a" stroke-width="0.8" stroke-linejoin="miter"/>
+<text x="269.50" y="200.00" font-size="10.5" fill="#5f5f5f" text-anchor="middle" font-weight="400">26.5</text>
+<path d="M342.00 184.00 L342.00 188.00" fill="none" stroke="#8a8a8a" stroke-width="0.8" stroke-linejoin="miter"/>
+<text x="342.00" y="200.00" font-size="10.5" fill="#5f5f5f" text-anchor="middle" font-weight="400">27</text>
+<path d="M52.00 184.00 L342.00 184.00" fill="none" stroke="#8a8a8a" stroke-width="1" stroke-linejoin="miter"/>
+<text x="197.00" y="216.00" font-size="11" fill="#5f5f5f" text-anchor="middle" font-weight="400">Frequency (GHz)</text>
+<text x="22.00" y="25.00" font-size="11" fill="#5f5f5f" text-anchor="start" font-weight="400">Reflection, all columns in step (dB)</text>
+<rect x="160.75" y="34.00" width="72.50" height="150.00" rx="0" fill="#f3f7fd" stroke="none" stroke-width="0"/>
+<path d="M52.00 84.71 L88.25 124.54 L124.50 141.48 L160.75 125.49 L197.00 109.29 L233.25 81.57 L269.50 66.20 L305.75 58.68 L342.00 56.34" fill="none" stroke="#9cc3f3" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M52.00 66.24 L88.25 83.48 L124.50 118.31 L160.75 153.98 L197.00 129.85 L233.25 105.44 L269.50 80.27 L305.75 66.60 L342.00 60.73" fill="none" stroke="#257de0" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M390.00 52.00 L412.00 52.00" fill="none" stroke="#9cc3f3" stroke-width="2.4" stroke-linejoin="miter"/>
+<text x="420.00" y="56.00" font-size="10.8" fill="#191919" text-anchor="start" font-weight="400">mesh 0.25 mm at the copper edges</text>
+<path d="M390.00 74.00 L412.00 74.00" fill="none" stroke="#257de0" stroke-width="2.4" stroke-linejoin="miter"/>
+<text x="420.00" y="78.00" font-size="10.8" fill="#191919" text-anchor="start" font-weight="400">mesh 0.16 mm</text>
+<text x="390.00" y="106.00" font-size="10.8" fill="#5f5f5f" text-anchor="start" font-weight="400"><tspan x="390.00" dy="0.00">A finer mesh moves the curve up in frequency.</tspan><tspan x="390.00" dy="15.12">The steps seen so far put the true centre close to</tspan><tspan x="390.00" dy="15.12">26.0 GHz. The band below −10 dB is about 1.5 GHz wide.</tspan></text></svg>

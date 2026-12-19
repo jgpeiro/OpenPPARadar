@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 452" width="700" height="452" font-family="Inter, Arial, sans-serif" role="img"><title>System block diagram</title><defs><marker id="m6a4ce2" viewBox="0 0 8 8" refX="7.2" refY="4" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 .8L8 4L0 7.2Z" fill="#6a4ce2"/></marker><marker id="m6a4ce2s" viewBox="0 0 8 8" refX=".8" refY="4" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto"><path d="M8 .8L0 4L8 7.2Z" fill="#6a4ce2"/></marker><marker id="m00a383" viewBox="0 0 8 8" refX="7.2" refY="4" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 .8L8 4L0 7.2Z" fill="#00a383"/></marker><marker id="m00a383s" viewBox="0 0 8 8" refX=".8" refY="4" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto"><path d="M8 .8L0 4L8 7.2Z" fill="#00a383"/></marker><marker id="mf47230" viewBox="0 0 8 8" refX="7.2" refY="4" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 .8L8 4L0 7.2Z" fill="#f47230"/></marker><marker id="mf47230s" viewBox="0 0 8 8" refX=".8" refY="4" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto"><path d="M8 .8L0 4L8 7.2Z" fill="#f47230"/></marker><marker id="m257de0" viewBox="0 0 8 8" refX="7.2" refY="4" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 .8L8 4L0 7.2Z" fill="#257de0"/></marker><marker id="m257de0s" viewBox="0 0 8 8" refX=".8" refY="4" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto"><path d="M8 .8L0 4L8 7.2Z" fill="#257de0"/></marker></defs><rect x="4.00" y="18.00" width="692.00" height="232.00" rx="4" fill="none" stroke="#cfcfcf" stroke-width="1"/>
+<text x="12.00" y="34.00" font-size="11" fill="#5f5f5f" text-anchor="start" font-weight="400">Transmit path</text>
+<rect x="16.00" y="82.00" width="80.00" height="42.00" rx="3" fill="#f1f1f1" stroke="#5f5f5f" stroke-width="1.3"/>
+<text x="56.00" y="100.56" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="600">Reference</text>
+<text x="56.00" y="114.36" font-size="10.2" fill="#5f5f5f" text-anchor="middle" font-weight="400">80 MHz</text>
+<rect x="118.00" y="82.00" width="84.00" height="42.00" rx="3" fill="#fdece2" stroke="#f47230" stroke-width="1.3"/>
+<text x="160.00" y="100.56" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="600">ADF4159</text>
+<text x="160.00" y="114.36" font-size="10.2" fill="#5f5f5f" text-anchor="middle" font-weight="400">ramp + PLL</text>
+<rect x="224.00" y="82.00" width="84.00" height="42.00" rx="3" fill="#fdece2" stroke="#f47230" stroke-width="1.3"/>
+<text x="266.00" y="100.56" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="600">HMC739</text>
+<text x="266.00" y="114.36" font-size="10.2" fill="#5f5f5f" text-anchor="middle" font-weight="400">26 GHz VCO</text>
+<rect x="330.00" y="82.00" width="54.00" height="42.00" rx="3" fill="#fdece2" stroke="#f47230" stroke-width="1.3"/>
+<text x="357.00" y="100.56" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="600">Split</text>
+<text x="357.00" y="114.36" font-size="10.2" fill="#5f5f5f" text-anchor="middle" font-weight="400">2 ways</text>
+<rect x="404.00" y="82.00" width="58.00" height="42.00" rx="3" fill="#e7f0fc" stroke="#257de0" stroke-width="1.3"/>
+<text x="433.00" y="100.56" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="600">PA</text>
+<text x="433.00" y="114.36" font-size="10.2" fill="#5f5f5f" text-anchor="middle" font-weight="400">+27 dBm</text>
+<path d="M96.00 103.00 L118.00 103.00" fill="none" stroke="#f47230" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#mf47230)"/>
+<path d="M202.00 103.00 L224.00 103.00" fill="none" stroke="#f47230" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#mf47230)"/>
+<path d="M308.00 103.00 L330.00 103.00" fill="none" stroke="#f47230" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#mf47230)"/>
+<path d="M384.00 103.00 L404.00 103.00" fill="none" stroke="#257de0" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#m257de0)"/>
+<path d="M266.00 82.00 L266.00 60.00 L160.00 60.00 L160.00 82.00" fill="none" stroke="#f47230" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#mf47230)"/>
+<text x="213.00" y="55.00" font-size="10.2" fill="#5f5f5f" text-anchor="middle" font-weight="400">÷ 16 output</text>
+<rect x="472.00" y="46.00" width="222.00" height="118.00" rx="4" fill="#fff" stroke="#191919" stroke-width="1.1" stroke-dasharray="5 3"/>
+<text x="583.00" y="156.00" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="600">Array board, transmit</text>
+<rect x="482.00" y="76.00" width="52.00" height="50.00" rx="3" fill="#e7f0fc" stroke="#257de0" stroke-width="1.3"/>
+<text x="508.00" y="98.56" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="600">1:16</text>
+<text x="508.00" y="112.36" font-size="10.2" fill="#5f5f5f" text-anchor="middle" font-weight="400">divider</text>
+<rect x="552.00" y="76.00" width="62.00" height="50.00" rx="3" fill="#e7f0fc" stroke="#257de0" stroke-width="1.3"/>
+<text x="583.00" y="98.56" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="600">16 × 3 bit</text>
+<text x="583.00" y="112.36" font-size="10.2" fill="#5f5f5f" text-anchor="middle" font-weight="400">PIN diodes</text>
+<rect x="632.00" y="76.00" width="52.00" height="50.00" rx="3" fill="#e7f0fc" stroke="#257de0" stroke-width="1.3"/>
+<text x="658.00" y="98.56" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="600">16</text>
+<text x="658.00" y="112.36" font-size="10.2" fill="#5f5f5f" text-anchor="middle" font-weight="400">columns</text>
+<path d="M534.00 89.00 L552.00 89.00" fill="none" stroke="#257de0" stroke-width="1.1" stroke-linejoin="miter" marker-end="url(#m257de0)"/>
+<path d="M534.00 101.00 L552.00 101.00" fill="none" stroke="#257de0" stroke-width="1.1" stroke-linejoin="miter" marker-end="url(#m257de0)"/>
+<path d="M534.00 113.00 L552.00 113.00" fill="none" stroke="#257de0" stroke-width="1.1" stroke-linejoin="miter" marker-end="url(#m257de0)"/>
+<path d="M614.00 89.00 L632.00 89.00" fill="none" stroke="#257de0" stroke-width="1.1" stroke-linejoin="miter" marker-end="url(#m257de0)"/>
+<path d="M614.00 101.00 L632.00 101.00" fill="none" stroke="#257de0" stroke-width="1.1" stroke-linejoin="miter" marker-end="url(#m257de0)"/>
+<path d="M614.00 113.00 L632.00 113.00" fill="none" stroke="#257de0" stroke-width="1.1" stroke-linejoin="miter" marker-end="url(#m257de0)"/>
+<path d="M462.00 103.00 L482.00 103.00" fill="none" stroke="#257de0" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#m257de0)"/>
+<text x="583.00" y="64.00" font-size="10.2" fill="#5f5f5f" text-anchor="middle" font-weight="400">the same board, built twice</text>
+<rect x="4.00" y="262.00" width="692.00" height="174.00" rx="4" fill="none" stroke="#cfcfcf" stroke-width="1"/>
+<text x="134.00" y="278.00" font-size="11" fill="#5f5f5f" text-anchor="start" font-weight="400">Receive path</text>
+<rect x="472.00" y="280.00" width="222.00" height="118.00" rx="4" fill="#fff" stroke="#191919" stroke-width="1.1" stroke-dasharray="5 3"/>
+<text x="583.00" y="390.00" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="600">Array board, receive</text>
+<rect x="482.00" y="310.00" width="52.00" height="50.00" rx="3" fill="#e7f0fc" stroke="#257de0" stroke-width="1.3"/>
+<text x="508.00" y="332.56" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="600">1:16</text>
+<text x="508.00" y="346.36" font-size="10.2" fill="#5f5f5f" text-anchor="middle" font-weight="400">combiner</text>
+<rect x="552.00" y="310.00" width="62.00" height="50.00" rx="3" fill="#e7f0fc" stroke="#257de0" stroke-width="1.3"/>
+<text x="583.00" y="332.56" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="600">16 × 3 bit</text>
+<text x="583.00" y="346.36" font-size="10.2" fill="#5f5f5f" text-anchor="middle" font-weight="400">PIN diodes</text>
+<rect x="632.00" y="310.00" width="52.00" height="50.00" rx="3" fill="#e7f0fc" stroke="#257de0" stroke-width="1.3"/>
+<text x="658.00" y="332.56" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="600">16</text>
+<text x="658.00" y="346.36" font-size="10.2" fill="#5f5f5f" text-anchor="middle" font-weight="400">columns</text>
+<path d="M552.00 323.00 L534.00 323.00" fill="none" stroke="#257de0" stroke-width="1.1" stroke-linejoin="miter" marker-end="url(#m257de0)"/>
+<path d="M552.00 335.00 L534.00 335.00" fill="none" stroke="#257de0" stroke-width="1.1" stroke-linejoin="miter" marker-end="url(#m257de0)"/>
+<path d="M552.00 347.00 L534.00 347.00" fill="none" stroke="#257de0" stroke-width="1.1" stroke-linejoin="miter" marker-end="url(#m257de0)"/>
+<path d="M632.00 323.00 L614.00 323.00" fill="none" stroke="#257de0" stroke-width="1.1" stroke-linejoin="miter" marker-end="url(#m257de0)"/>
+<path d="M632.00 335.00 L614.00 335.00" fill="none" stroke="#257de0" stroke-width="1.1" stroke-linejoin="miter" marker-end="url(#m257de0)"/>
+<path d="M632.00 347.00 L614.00 347.00" fill="none" stroke="#257de0" stroke-width="1.1" stroke-linejoin="miter" marker-end="url(#m257de0)"/>
+<rect x="396.00" y="314.00" width="60.00" height="42.00" rx="3" fill="#e7f0fc" stroke="#257de0" stroke-width="1.3"/>
+<text x="426.00" y="332.56" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="600">LNA</text>
+<text x="426.00" y="346.36" font-size="10.2" fill="#5f5f5f" text-anchor="middle" font-weight="400">ADL8142</text>
+<rect x="312.00" y="314.00" width="66.00" height="42.00" rx="3" fill="#fdece2" stroke="#f47230" stroke-width="1.3"/>
+<text x="345.00" y="332.56" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="600">I/Q mixer</text>
+<text x="345.00" y="346.36" font-size="10.2" fill="#5f5f5f" text-anchor="middle" font-weight="400">HMC524A</text>
+<rect x="226.00" y="314.00" width="68.00" height="42.00" rx="3" fill="#dff5ef" stroke="#00a383" stroke-width="1.3"/>
+<text x="260.00" y="332.56" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="600">IF amp</text>
+<text x="260.00" y="346.36" font-size="10.2" fill="#5f5f5f" text-anchor="middle" font-weight="400">filter</text>
+<rect x="140.00" y="314.00" width="68.00" height="42.00" rx="3" fill="#dff5ef" stroke="#00a383" stroke-width="1.3"/>
+<text x="174.00" y="332.56" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="600">ADC</text>
+<text x="174.00" y="346.36" font-size="10.2" fill="#5f5f5f" text-anchor="middle" font-weight="400">2 × 14 bit</text>
+<rect x="16.00" y="304.00" width="104.00" height="62.00" rx="3" fill="#f1f1f1" stroke="#5f5f5f" stroke-width="1.3"/>
+<text x="68.00" y="326.44" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="600">FPGA</text>
+<text x="68.00" y="340.24" font-size="10.2" fill="#5f5f5f" text-anchor="middle" font-weight="400"><tspan x="68.00" dy="0.00">ECP5: timing,</tspan><tspan x="68.00" dy="12.44">beams, Ethernet</tspan></text>
+<path d="M482.00 335.00 L456.00 335.00" fill="none" stroke="#257de0" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#m257de0)"/>
+<path d="M396.00 335.00 L378.00 335.00" fill="none" stroke="#257de0" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#m257de0)"/>
+<path d="M312.00 329.00 L294.00 329.00" fill="none" stroke="#00a383" stroke-width="1.1" stroke-linejoin="miter" marker-end="url(#m00a383)"/>
+<path d="M312.00 341.00 L294.00 341.00" fill="none" stroke="#00a383" stroke-width="1.1" stroke-linejoin="miter" marker-end="url(#m00a383)"/>
+<path d="M226.00 329.00 L208.00 329.00" fill="none" stroke="#00a383" stroke-width="1.1" stroke-linejoin="miter" marker-end="url(#m00a383)"/>
+<path d="M226.00 341.00 L208.00 341.00" fill="none" stroke="#00a383" stroke-width="1.1" stroke-linejoin="miter" marker-end="url(#m00a383)"/>
+<path d="M140.00 329.00 L120.00 329.00" fill="none" stroke="#00a383" stroke-width="1.1" stroke-linejoin="miter" marker-end="url(#m00a383)"/>
+<path d="M140.00 341.00 L120.00 341.00" fill="none" stroke="#00a383" stroke-width="1.1" stroke-linejoin="miter" marker-end="url(#m00a383)"/>
+<path d="M357.00 124.00 L357.00 178.00" fill="none" stroke="#f47230" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#mf47230)"/>
+<rect x="322.00" y="178.00" width="70.00" height="34.00" rx="3" fill="#fdece2" stroke="#f47230" stroke-width="1.3"/>
+<text x="357.00" y="192.56" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="600">LO driver</text>
+<text x="357.00" y="206.36" font-size="10.2" fill="#5f5f5f" text-anchor="middle" font-weight="400">HMC383</text>
+<path d="M357.00 212.00 L357.00 262.00 L345.00 262.00" fill="none" stroke="#f47230" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M345.00 262.00 L345.00 314.00" fill="none" stroke="#f47230" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#mf47230)"/>
+<path d="M44.00 304.00 L44.00 226.00" fill="none" stroke="#6a4ce2" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M44.00 226.00 L583.00 226.00" fill="none" stroke="#6a4ce2" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M583.00 226.00 L583.00 164.00" fill="none" stroke="#6a4ce2" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#m6a4ce2)"/>
+<path d="M583.00 226.00 L583.00 280.00" fill="none" stroke="#6a4ce2" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#m6a4ce2)"/>
+<text x="470.00" y="221.00" font-size="10.2" fill="#5f5f5f" text-anchor="middle" font-weight="400">beam codes, 48 bits per board</text>
+<path d="M82.00 304.00 L82.00 200.00 L160.00 200.00 L160.00 124.00" fill="none" stroke="#6a4ce2" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#m6a4ce2)"/>
+<text x="125.00" y="195.00" font-size="10.2" fill="#5f5f5f" text-anchor="middle" font-weight="400">start of sweep</text>
+<rect x="16.00" y="394.00" width="104.00" height="34.00" rx="3" fill="#f1f1f1" stroke="#5f5f5f" stroke-width="1.3"/>
+<text x="68.00" y="408.56" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="600">PC</text>
+<text x="68.00" y="422.36" font-size="10.2" fill="#5f5f5f" text-anchor="middle" font-weight="400">FFTs, detection</text>
+<path d="M68.00 366.00 L68.00 394.00" fill="none" stroke="#00a383" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#m00a383)"/>
+<text x="76.00" y="384.00" font-size="10.2" fill="#5f5f5f" text-anchor="start" font-weight="400">Gigabit Ethernet</text></svg>
