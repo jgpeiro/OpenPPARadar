@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "ppar")(type "KiCad")(uri "${KIPRJMOD}/ppar.pretty")(options "")(descr "OpenPPARadar footprints")))

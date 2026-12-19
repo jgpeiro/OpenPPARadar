@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 236" width="700" height="236" font-family="Inter, Arial, sans-serif" role="img"><title>Receiver filter</title><defs></defs><path d="M52.00 184.00 L452.00 184.00" fill="none" stroke="#e3e3e3" stroke-width="0.8" stroke-linejoin="miter"/>
+<text x="46.00" y="188.00" font-size="10.5" fill="#5f5f5f" text-anchor="end" font-weight="400">−50</text>
+<path d="M52.00 156.73 L452.00 156.73" fill="none" stroke="#e3e3e3" stroke-width="0.8" stroke-linejoin="miter"/>
+<text x="46.00" y="160.73" font-size="10.5" fill="#5f5f5f" text-anchor="end" font-weight="400">−40</text>
+<path d="M52.00 129.45 L452.00 129.45" fill="none" stroke="#e3e3e3" stroke-width="0.8" stroke-linejoin="miter"/>
+<text x="46.00" y="133.45" font-size="10.5" fill="#5f5f5f" text-anchor="end" font-weight="400">−30</text>
+<path d="M52.00 102.18 L452.00 102.18" fill="none" stroke="#e3e3e3" stroke-width="0.8" stroke-linejoin="miter"/>
+<text x="46.00" y="106.18" font-size="10.5" fill="#5f5f5f" text-anchor="end" font-weight="400">−20</text>
+<path d="M52.00 74.91 L452.00 74.91" fill="none" stroke="#e3e3e3" stroke-width="0.8" stroke-linejoin="miter"/>
+<text x="46.00" y="78.91" font-size="10.5" fill="#5f5f5f" text-anchor="end" font-weight="400">−10</text>
+<path d="M52.00 47.64 L452.00 47.64" fill="none" stroke="#e3e3e3" stroke-width="0.8" stroke-linejoin="miter"/>
+<text x="46.00" y="51.64" font-size="10.5" fill="#5f5f5f" text-anchor="end" font-weight="400">0</text>
+<path d="M52.00 184.00 L52.00 188.00" fill="none" stroke="#8a8a8a" stroke-width="0.8" stroke-linejoin="miter"/>
+<text x="52.00" y="200.00" font-size="10.5" fill="#5f5f5f" text-anchor="middle" font-weight="400">0.1</text>
+<path d="M125.35 184.00 L125.35 188.00" fill="none" stroke="#8a8a8a" stroke-width="0.8" stroke-linejoin="miter"/>
+<text x="125.35" y="200.00" font-size="10.5" fill="#5f5f5f" text-anchor="middle" font-weight="400">0.3</text>
+<path d="M205.72 184.00 L205.72 188.00" fill="none" stroke="#8a8a8a" stroke-width="0.8" stroke-linejoin="miter"/>
+<text x="205.72" y="200.00" font-size="10.5" fill="#5f5f5f" text-anchor="middle" font-weight="400">1</text>
+<path d="M279.07 184.00 L279.07 188.00" fill="none" stroke="#8a8a8a" stroke-width="0.8" stroke-linejoin="miter"/>
+<text x="279.07" y="200.00" font-size="10.5" fill="#5f5f5f" text-anchor="middle" font-weight="400">3</text>
+<path d="M359.45 184.00 L359.45 188.00" fill="none" stroke="#8a8a8a" stroke-width="0.8" stroke-linejoin="miter"/>
+<text x="359.45" y="200.00" font-size="10.5" fill="#5f5f5f" text-anchor="middle" font-weight="400">10</text>
+<path d="M432.79 184.00 L432.79 188.00" fill="none" stroke="#8a8a8a" stroke-width="0.8" stroke-linejoin="miter"/>
+<text x="432.79" y="200.00" font-size="10.5" fill="#5f5f5f" text-anchor="middle" font-weight="400">30</text>
+<path d="M52.00 184.00 L452.00 184.00" fill="none" stroke="#8a8a8a" stroke-width="1" stroke-linejoin="miter"/>
+<text x="252.00" y="216.00" font-size="11" fill="#5f5f5f" text-anchor="middle" font-weight="400">Frequency of the beat note (MHz)</text>
+<text x="22.00" y="25.00" font-size="11" fill="#5f5f5f" text-anchor="start" font-weight="400">Gain relative to the maximum (dB)</text>
+<rect x="52.00" y="34.00" width="296.60" height="150.00" rx="0" fill="#f3f7fd" stroke="none" stroke-width="0"/>
+<text x="200.30" y="46.00" font-size="10.5" fill="#5f5f5f" text-anchor="middle" font-weight="400">wanted echoes</text>
+<path d="M52.00 121.99 L54.56 120.26 L57.12 118.52 L59.69 116.80 L62.25 115.08 L64.81 113.37 L67.37 111.67 L69.93 109.97 L72.50 108.29 L75.06 106.61 L77.62 104.95 L80.18 103.30 L82.74 101.65 L85.31 100.02 L87.87 98.41 L90.43 96.81 L92.99 95.22 L95.56 93.65 L98.12 92.10 L100.68 90.56 L103.24 89.04 L105.80 87.54 L108.37 86.07 L110.93 84.61 L113.49 83.18 L116.05 81.77 L118.61 80.38 L121.18 79.02 L123.74 77.69 L126.30 76.38 L128.86 75.11 L131.42 73.86 L133.99 72.64 L136.55 71.45 L139.11 70.30 L141.67 69.18 L144.23 68.09 L146.80 67.03 L149.36 66.01 L151.92 65.02 L154.48 64.07 L157.04 63.15 L159.61 62.26 L162.17 61.41 L164.73 60.59 L167.29 59.81 L169.86 59.06 L172.42 58.35 L174.98 57.66 L177.54 57.01 L180.10 56.39 L182.67 55.81 L185.23 55.25 L187.79 54.72 L190.35 54.22 L192.91 53.74 L195.48 53.30 L198.04 52.88 L200.60 52.48 L203.16 52.10 L205.72 51.75 L208.29 51.42 L210.85 51.11 L213.41 50.82 L215.97 50.55 L218.53 50.30 L221.10 50.06 L223.66 49.84 L226.22 49.64 L228.78 49.44 L231.35 49.27 L233.91 49.10 L236.47 48.95 L239.03 48.81 L241.59 48.68 L244.16 48.56 L246.72 48.45 L249.28 48.34 L251.84 48.25 L254.40 48.17 L256.97 48.09 L259.53 48.02 L262.09 47.96 L264.65 47.90 L267.21 47.85 L269.78 47.80 L272.34 47.77 L274.90 47.73 L277.46 47.71 L280.02 47.68 L282.59 47.66 L285.15 47.65 L287.71 47.64 L290.27 47.64 L292.83 47.64 L295.40 47.64 L297.96 47.65 L300.52 47.66 L303.08 47.67 L305.65 47.69 L308.21 47.71 L310.77 47.74 L313.33 47.77 L315.89 47.81 L318.46 47.85 L321.02 47.90 L323.58 47.95 L326.14 48.01 L328.70 48.09 L331.27 48.18 L333.83 48.29 L336.39 48.42 L338.95 48.59 L341.51 48.79 L344.08 49.06 L346.64 49.39 L349.20 49.82 L351.76 50.37 L354.32 51.05 L356.89 51.91 L359.45 52.97 L362.01 54.25 L364.57 55.78 L367.13 57.57 L369.70 59.60 L372.26 61.88 L374.82 64.39 L377.38 67.08 L379.95 69.95 L382.51 72.95 L385.07 76.07 L387.63 79.27 L390.19 82.55 L392.76 85.88 L395.32 89.25 L397.88 92.65 L400.44 96.08 L403.00 99.53 L405.57 102.99 L408.13 106.47 L410.69 109.95 L413.25 113.45 L415.81 116.94 L418.38 120.45 L420.94 123.96 L423.50 127.47 L426.06 130.99 L428.62 134.51 L431.19 138.03 L433.75 141.56 L436.31 145.08 L438.87 148.61 L441.44 152.14 L444.00 155.67 L446.56 159.21 L449.12 162.74 L451.68 166.27" fill="none" stroke="#00a383" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="480.00" y="60.00" font-size="10.8" fill="#5f5f5f" text-anchor="start" font-weight="400"><tspan x="480.00" dy="0.00">Maximum gain 37 dB.</tspan><tspan x="480.00" dy="15.66">Below 1 MHz the gain falls, because</tspan><tspan x="480.00" dy="15.66">near echoes are strong. At 8.5 MHz,</tspan><tspan x="480.00" dy="15.66">the farthest range, it is 0.8 dB lower.</tspan><tspan x="480.00" dy="15.66">At 31.5 MHz, where noise would fold</tspan><tspan x="480.00" dy="15.66">back into the band, it is 36 dB lower.</tspan></text></svg>

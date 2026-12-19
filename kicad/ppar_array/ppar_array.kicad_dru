@@ -1,0 +1,12 @@
+(version 1)
+# The 26 GHz elements are copper shapes with one net at each end. Neighbouring elements touch by design.
+(rule "printed RF parts may touch their neighbours"
+  (condition "A.Layer == B.Layer && (A.Reference == 'PS*' || A.Reference == 'TL*' || A.Reference == 'WD*' || A.Reference == 'DIV*' || A.Reference == 'ANT*' || A.memberOfFootprint('PS*') || A.memberOfFootprint('TL*') || A.memberOfFootprint('WD*') || A.memberOfFootprint('DIV*') || A.memberOfFootprint('ANT*')) && (B.NetClass == 'RF26G' || A.NetClass == 'RF26G') && B.NetName != '/GND' && B.NetName != 'GND'")
+  (constraint clearance (min 0mm)))
+(rule "copper to edge"
+  (condition "A.Type == 'Track' || A.Type == 'Via' || A.Type == 'Zone'")
+  (constraint edge_clearance (min 0.3mm)))
+(rule "small RF parts sit closer than their courtyards"
+  (severity ignore)
+  (condition "A.Reference == 'D*' || A.Reference == 'WD*' || A.Reference == 'PS*' || A.Reference == 'R?' || A.Reference == 'R20*' || A.Reference == 'R119'")
+  (constraint courtyard_clearance (min 0mm)))

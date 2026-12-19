@@ -1,0 +1,58 @@
+ERC report (2026-12-19T16:17:15, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+
+***** Sheet /Channel 1/
+
+***** Sheet /Channel 2/
+
+***** Sheet /Channel 3/
+
+***** Sheet /Channel 4/
+
+***** Sheet /Channel 5/
+
+***** Sheet /Channel 6/
+
+***** Sheet /Channel 7/
+
+***** Sheet /Channel 8/
+
+***** Sheet /Channel 9/
+
+***** Sheet /Channel 10/
+
+***** Sheet /Channel 11/
+
+***** Sheet /Channel 12/
+
+***** Sheet /Channel 13/
+
+***** Sheet /Channel 14/
+
+***** Sheet /Channel 15/
+
+***** Sheet /Channel 16/
+
+***** Sheet /Driver 1/
+
+***** Sheet /Driver 2/
+
+***** Sheet /Driver 3/
+
+***** Sheet /Driver 4/
+
+***** Sheet /Driver 5/
+
+***** Sheet /Driver 6/
+
+***** Sheet /Control and supply/
+
+ ** ERC messages: 0  Errors 0  Warnings 0
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

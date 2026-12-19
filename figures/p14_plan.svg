@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 236" width="700" height="236" font-family="Inter, Arial, sans-serif" role="img"><title>Work plan</title><defs><marker id="m191919" viewBox="0 0 8 8" refX="7.2" refY="4" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 .8L8 4L0 7.2Z" fill="#191919"/></marker><marker id="m191919s" viewBox="0 0 8 8" refX=".8" refY="4" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto"><path d="M8 .8L0 4L8 7.2Z" fill="#191919"/></marker></defs><rect x="2.00" y="30.00" width="104.00" height="78.00" rx="3" fill="#e7f0fc" stroke="#257de0" stroke-width="1.3"/>
+<text x="54.00" y="66.27" font-size="10.6" fill="#191919" text-anchor="middle" font-weight="600">Design document</text>
+<text x="54.00" y="78.99" font-size="10.2" fill="#5f5f5f" text-anchor="middle" font-weight="400">revision C</text>
+<rect x="120.60" y="30.00" width="104.00" height="78.00" rx="3" fill="#e7f0fc" stroke="#257de0" stroke-width="1.3"/>
+<text x="172.60" y="60.15" font-size="10.6" fill="#191919" text-anchor="middle" font-weight="600">Field models</text>
+<text x="172.60" y="72.87" font-size="10.2" fill="#5f5f5f" text-anchor="middle" font-weight="400"><tspan x="172.60" dy="0.00">boards and both</tspan><tspan x="172.60" dy="12.44">arrays done</tspan></text>
+<path d="M106.00 69.00 L120.60 69.00" fill="none" stroke="#191919" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#m191919)"/>
+<rect x="239.20" y="30.00" width="104.00" height="78.00" rx="3" fill="#fdece2" stroke="#f47230" stroke-width="1.3"/>
+<text x="291.20" y="60.15" font-size="10.6" fill="#191919" text-anchor="middle" font-weight="600">Channel board</text>
+<text x="291.20" y="72.87" font-size="10.2" fill="#5f5f5f" text-anchor="middle" font-weight="400"><tspan x="291.20" dy="0.00">layout done;</tspan><tspan x="291.20" dy="12.44">build first</tspan></text>
+<path d="M224.60 69.00 L239.20 69.00" fill="none" stroke="#191919" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#m191919)"/>
+<rect x="357.80" y="30.00" width="104.00" height="78.00" rx="3" fill="#fdece2" stroke="#f47230" stroke-width="1.3"/>
+<text x="409.80" y="60.15" font-size="10.6" fill="#191919" text-anchor="middle" font-weight="600">Array board</text>
+<text x="409.80" y="72.87" font-size="10.2" fill="#5f5f5f" text-anchor="middle" font-weight="400"><tspan x="409.80" dy="0.00">layout done;</tspan><tspan x="409.80" dy="12.44">build after C</tspan></text>
+<path d="M343.20 69.00 L357.80 69.00" fill="none" stroke="#191919" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#m191919)"/>
+<rect x="476.40" y="30.00" width="104.00" height="78.00" rx="3" fill="#fdece2" stroke="#f47230" stroke-width="1.3"/>
+<text x="528.40" y="60.15" font-size="10.6" fill="#191919" text-anchor="middle" font-weight="600">Core board</text>
+<text x="528.40" y="72.87" font-size="10.2" fill="#5f5f5f" text-anchor="middle" font-weight="400"><tspan x="528.40" dy="0.00">layout done;</tspan><tspan x="528.40" dy="12.44">build after C</tspan></text>
+<path d="M461.80 69.00 L476.40 69.00" fill="none" stroke="#191919" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#m191919)"/>
+<rect x="595.00" y="30.00" width="104.00" height="78.00" rx="3" fill="#dff5ef" stroke="#00a383" stroke-width="1.3"/>
+<text x="647.00" y="60.15" font-size="10.6" fill="#191919" text-anchor="middle" font-weight="600">Integration</text>
+<text x="647.00" y="72.87" font-size="10.2" fill="#5f5f5f" text-anchor="middle" font-weight="400"><tspan x="647.00" dy="0.00">beams, calibration,</tspan><tspan x="647.00" dy="12.44">licensed field test</tspan></text>
+<path d="M580.40 69.00 L595.00 69.00" fill="none" stroke="#191919" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#m191919)"/>
+<text x="2.00" y="18.00" font-size="11.5" fill="#191919" text-anchor="start" font-weight="600">Work packages</text>
+<text x="2.00" y="140.00" font-size="11.5" fill="#191919" text-anchor="start" font-weight="600">Open-source tools</text>
+<rect x="2.00" y="152.00" width="104.00" height="48.00" rx="3" fill="#f1f1f1" stroke="#5f5f5f" stroke-width="1.3"/>
+<text x="54.00" y="173.21" font-size="10.4" fill="#191919" text-anchor="middle" font-weight="600">Budgets</text>
+<text x="54.00" y="185.69" font-size="10.2" fill="#5f5f5f" text-anchor="middle" font-weight="400">Python, own solvers</text>
+<rect x="120.60" y="152.00" width="104.00" height="48.00" rx="3" fill="#f1f1f1" stroke="#5f5f5f" stroke-width="1.3"/>
+<text x="172.60" y="173.21" font-size="10.4" fill="#191919" text-anchor="middle" font-weight="600">3D fields</text>
+<text x="172.60" y="185.69" font-size="10.2" fill="#5f5f5f" text-anchor="middle" font-weight="400">EMerge, openEMS</text>
+<rect x="239.20" y="152.00" width="104.00" height="48.00" rx="3" fill="#f1f1f1" stroke="#5f5f5f" stroke-width="1.3"/>
+<text x="291.20" y="173.21" font-size="10.4" fill="#191919" text-anchor="middle" font-weight="600">Circuits</text>
+<text x="291.20" y="185.69" font-size="10.2" fill="#5f5f5f" text-anchor="middle" font-weight="400">ngspice</text>
+<rect x="357.80" y="152.00" width="104.00" height="48.00" rx="3" fill="#f1f1f1" stroke="#5f5f5f" stroke-width="1.3"/>
+<text x="409.80" y="173.21" font-size="10.4" fill="#191919" text-anchor="middle" font-weight="600">Schematics, board</text>
+<text x="409.80" y="185.69" font-size="10.2" fill="#5f5f5f" text-anchor="middle" font-weight="400">KiCad</text>
+<rect x="476.40" y="152.00" width="104.00" height="48.00" rx="3" fill="#f1f1f1" stroke="#5f5f5f" stroke-width="1.3"/>
+<text x="528.40" y="173.21" font-size="10.4" fill="#191919" text-anchor="middle" font-weight="600">Logic</text>
+<text x="528.40" y="185.69" font-size="10.2" fill="#5f5f5f" text-anchor="middle" font-weight="400">Yosys, nextpnr</text>
+<rect x="595.00" y="152.00" width="104.00" height="48.00" rx="3" fill="#f1f1f1" stroke="#5f5f5f" stroke-width="1.3"/>
+<text x="647.00" y="173.21" font-size="10.4" fill="#191919" text-anchor="middle" font-weight="600">Housing</text>
+<text x="647.00" y="185.69" font-size="10.2" fill="#5f5f5f" text-anchor="middle" font-weight="400">FreeCAD</text></svg>
